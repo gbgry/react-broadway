@@ -1,5 +1,5 @@
 import "./headings.css";
-import style from "./Headings.module.css";
+import style from "./headings.module.css";
 
 export const Heading = () => {
   const pageTitle = "SignIn Page";
